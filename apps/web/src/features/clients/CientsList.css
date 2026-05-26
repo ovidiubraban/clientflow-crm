@@ -1,0 +1,16 @@
+.clients-list {
+  margin-top: 32px;
+}
+
+.clients-list__title {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+.clients-list__items {
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}

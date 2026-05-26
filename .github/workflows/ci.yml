@@ -9,7 +9,7 @@ on:
       - main
 
 jobs:
-  checks:
+  web-checks:
     runs-on: ubuntu-latest
 
     steps:
@@ -20,12 +20,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
 
       - name: Install dependencies
         run: npm ci
 
-      - name: Run lint
-        run: npm run lint
+      - name: Run web lint
+        run: npm run lint:web
 
-      - name: Run build
-        run: npm run build
+      - name: Run  web build
+        run: npm run build:web
